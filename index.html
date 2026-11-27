@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="description" content="Rohan Pradhan — Python developer and BSc Computer Applications student based in New Delhi, India.">
+  <title>Rohan Pradhan — Portfolio</title>
+  <script>document.documentElement.className = 'js';</script>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;500;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <canvas id="bg" aria-hidden="true"></canvas>
+  <div class="wm" aria-hidden="true"></div>
+
+  <div class="page">
+    <header class="top">
+      <div class="wrap">
+        <a class="brand" href="#top">Rohan Pradhan</a>
+        <nav aria-label="Sections">
+          <a href="#about">About</a>
+          <a href="#skills">Skills</a>
+          <a href="#projects">Projects</a>
+          <a href="#achievements">Achievements</a>
+          <a href="#academics">Academics</a>
+          <a href="#contact">Contact</a>
+        </nav>
+        <button class="tg" id="tg" type="button" aria-label="Switch between light and dark theme">Theme</button>
+      </div>
+      <div class="progress" aria-hidden="true"></div>
+    </header>
+
+    <main id="main" class="wrap">
+      <div id="top" class="hero">
+        <p class="status rv"><span class="dot"></span>Open to fresher Python roles</p>
+        <h1 class="rv" style="--d:.1s">Rohan Pradhan</h1>
+        <p class="role rv" style="--d:.2s">Python developer and BSc Computer Applications student</p>
+        <p class="lead rv" style="--d:.3s">I build with object-oriented Python, practise data structures and algorithms, and study network security fundamentals. Based in New Delhi, India.</p>
+        <div class="btns rv" style="--d:.4s">
+          <a class="btn primary" href="#projects">View projects</a>
+          <a class="btn" href="#contact">Contact me</a>
+        </div>
+      </div>
+
+      <section id="about">
+        <div class="two">
+          <div class="about rv">
+            <h2>About me</h2>
+            <p>I’m a BSc Computer Applications student working towards a career as a Python developer. I write object-oriented Python, work with databases, and I’m currently strengthening my data structures, algorithms and time and space complexity analysis.</p>
+            <p>Outside coursework I study how networks are attacked and defended, using tools such as Wireshark. I also use AI tools to build frontends quickly and to get precise results through careful prompting.</p>
+          </div>
+          <pre class="code rv" style="--d:.15s" aria-label="Profile summary written as a Python class"><span class="bar1">profile.py</span><code><span class="k">class</span> <span class="f">Rohan</span>(Developer):
+    role = <span class="s">"Python Developer (Fresher)"</span>
+    based_in = <span class="s">"New Delhi, India"</span>
+    studying = <span class="s">"BSc Computer Applications"</span>
+    learning = [<span class="s">"DSA"</span>, <span class="s">"Complexity Analysis"</span>]
+    interests = [<span class="s">"Network Security"</span>,
+                 <span class="s">"Ethical Hacking"</span>]
+
+    <span class="k">def</span> <span class="f">open_to</span>(self):
+        <span class="k">return</span> <span class="s">"Fresher Python roles"</span></code></pre>
+        </div>
+      </section>
+
+      <section id="skills">
+        <h2 class="rv">Skills</h2>
+        <p class="sub rv">Dashed items are topics I’m currently learning.</p>
+        <div class="groups">
+          <div class="group rv">
+            <h3>Programming</h3>
+            <ul class="chips">
+              <li>Python</li>
+              <li>OOP</li>
+              <li>DBMS access</li>
+              <li>Network programming</li>
+              <li class="learning">DSA in Python</li>
+              <li class="learning">Time and space complexity</li>
+            </ul>
+          </div>
+          <div class="group rv" style="--d:.1s">
+            <h3>Network security</h3>
+            <ul class="chips">
+              <li>Wireshark</li>
+              <li>Social engineering awareness</li>
+              <li>Ethical hacking fundamentals</li>
+            </ul>
+          </div>
+          <div class="group rv" style="--d:.2s">
+            <h3>AI-assisted development</h3>
+            <ul class="chips">
+              <li>Frontend with AI tools</li>
+              <li>Prompt engineering</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section id="projects">
+        <h2 class="rv">Projects</h2>
+        <p class="sub rv">Selected work with source code and demos.</p>
+        <!--
+          HOW TO ADD A PROJECT:
+          1. Copy one full <article class="card empty"> ... </article> block below and paste it inside this grid.
+          2. <h3> : project name.
+          3. first <p> : 1 to 2 lines on what it does and the problem it solves.
+          4. <ul class="chips"> : one <li> per technology used (Python, SQLite, Socket, etc.).
+          5. <div class="links"> : replace both "#" with your GitHub repo link and live demo link. Delete a link you don't have.
+          6. Remove the word "empty" from class="card empty" so the dashed sample look turns into a normal card.
+        -->
+        <div class="grid">
+          <article class="card empty rv">
+            <h3>Project title</h3>
+            <p>One or two lines on what the project does and the problem it solves.</p>
+            <ul class="chips">
+              <li>Python</li>
+              <li>Technology</li>
+            </ul>
+            <div class="links">
+              <a href="#projects">Source code</a>
+              <a href="#projects">Live demo</a>
+            </div>
+          </article>
+
+          <article class="card empty rv" style="--d:.1s">
+            <h3>Project title</h3>
+            <p>One or two lines on what the project does and the problem it solves.</p>
+            <ul class="chips">
+              <li>Python</li>
+              <li>Technology</li>
+            </ul>
+            <div class="links">
+              <a href="#projects">Source code</a>
+              <a href="#projects">Live demo</a>
+            </div>
+          </article>
+
+          <article class="card empty rv" style="--d:.2s">
+            <h3>Project title</h3>
+            <p>One or two lines on what the project does and the problem it solves.</p>
+            <ul class="chips">
+              <li>Python</li>
+              <li>Technology</li>
+            </ul>
+            <div class="links">
+              <a href="#projects">Source code</a>
+              <a href="#projects">Live demo</a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="achievements">
+        <h2 class="rv">Achievements and certifications</h2>
+        <p class="sub rv">Certificates, awards, scholarships and competition results.</p>
+        <!--
+          HOW TO ADD AN ACHIEVEMENT OR CERTIFICATE:
+          1. Copy one <article class="card empty"> block below.
+          2. <h3> : title (e.g. certificate name, award, rank, scholarship).
+          3. <p>  : issuer, year, and one line on what it was for.
+          4. Remove the word "empty" from the class once filled.
+        -->
+        <div class="grid">
+          <article class="card empty rv">
+            <h3>Achievement or certificate</h3>
+            <p>Issuer, year, and what it was awarded for.</p>
+          </article>
+
+          <article class="card empty rv" style="--d:.1s">
+            <h3>Achievement or certificate</h3>
+            <p>Issuer, year, and what it was awarded for.</p>
+          </article>
+
+          <article class="card empty rv" style="--d:.2s">
+            <h3>Achievement or certificate</h3>
+            <p>Issuer, year, and what it was awarded for.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="academics">
+        <h2 class="rv">Academic profile</h2>
+        <p class="sub rv">Education, results and academic activity.</p>
+        <div class="two">
+          <div class="edu">
+            <div class="row rv">
+              <strong>BSc Computer Applications</strong>
+              <span>Bhai Parmanand Institute of Business Studies, DSEU Shakarpur Campus 2</span>
+              <span>Pursuing. First-year CGPA 8.6 / 10</span>
+              <div class="bars" role="img" aria-label="Semester 1 SGPA 8.1, Semester 2 SGPA 9.1, both out of 10">
+                <div class="bar">
+                  <span>Sem 1</span>
+                  <div class="trk"><i style="--w:81%"></i></div>
+                  <b>8.1</b>
+                </div>
+                <div class="bar">
+                  <span>Sem 2</span>
+                  <div class="trk"><i style="--w:91%"></i></div>
+                  <b>9.1</b>
+                </div>
+              </div>
+            </div>
+
+            <div class="row rv" style="--d:.1s">
+              <strong>Class 12, Science</strong>
+              <span>Completed 2025 with 73%</span>
+            </div>
+
+            <div class="row rv" style="--d:.2s">
+              <strong>Languages</strong>
+              <span>Hindi (proficient), Odia (proficient), English (conversational)</span>
+            </div>
+          </div>
+
+          <div class="tiles" style="margin-top:0">
+            <!--
+              ACADEMIC EXTRAS (each tile below is a sample slot):
+              - Relevant coursework : subjects that match the job (Data Structures, DBMS, Computer Networks, etc.)
+              - Workshops and hackathons : event name, organiser, year, your role or result
+              - Leadership and extracurriculars : club, society or committee, your position, what you did
+              - Research or publications : paper, poster or seminar title, venue, year
+              Replace the text, then remove the word "empty" from the class.
+            -->
+            <div class="tile empty rv">
+              <h3>Relevant coursework</h3>
+              <p>List the subjects that relate to the role.</p>
+            </div>
+            <div class="tile empty rv" style="--d:.1s">
+              <h3>Workshops and hackathons</h3>
+              <p>Event, organiser, year, and your result.</p>
+            </div>
+            <div class="tile empty rv" style="--d:.2s">
+              <h3>Leadership and extracurriculars</h3>
+              <p>Club or committee, position, and what you did.</p>
+            </div>
+            <div class="tile empty rv" style="--d:.3s">
+              <h3>Research or publications</h3>
+              <p>Title, venue and year.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact">
+        <h2 class="rv">Contact</h2>
+        <p class="sub rv">Open to fresher Python roles, internships and collaboration. Email is the fastest way to reach me.</p>
+        <div class="cgrid">
+          <div class="chs">
+            <div class="ch rv">
+              <small>email</small>
+              <a href="mailto:swarajpradhan514@gmail.com">swarajpradhan514@gmail.com</a>
+              <button type="button" data-copy="swarajpradhan514@gmail.com">Copy</button>
+            </div>
+            <div class="ch rv" style="--d:.1s">
+              <small>github</small>
+              <a href="https://github.com/lucifer-bit-404" target="_blank" rel="noopener noreferrer">github.com/lucifer-bit-404</a>
+            </div>
+            <div class="ch rv" style="--d:.2s">
+              <small>linkedin</small>
+              <a href="https://www.linkedin.com/in/rohanx404" target="_blank" rel="noopener noreferrer">linkedin.com/in/rohanx404</a>
+            </div>
+            <p id="st" role="status" aria-live="polite"></p>
+          </div>
+
+          <div class="compose card rv" style="--d:.1s">
+            <h3>Send a message</h3>
+            <label>Your name<input id="cn" autocomplete="name"></label>
+            <label>Subject<input id="cs" value="Regarding your portfolio"></label>
+            <label>Message<textarea id="cm"></textarea></label>
+            <a class="btn primary" id="send" href="mailto:swarajpradhan514@gmail.com">Open in mail app</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="wrap">
+        <p class="ftname" aria-hidden="true">Rohan Pradhan</p>
+        © 2026 Rohan Pradhan. New Delhi, India.
+      </div>
+    </footer>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js" defer></script>
+  <script src="js/main.js" defer></script>
+  <script src="js/background.js" defer></script>
+</body>
+</html>

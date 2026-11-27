@@ -1,0 +1,379 @@
+/* UI components, cards, code block, chips, progress bars, form, and motion */
+
+.status {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  align-self: flex-start;
+  border: 1px solid var(--line);
+  background: var(--surf);
+  border-radius: 999px;
+  padding: 6px 14px;
+  font: 500 0.85rem "JetBrains Mono", monospace;
+  color: var(--muted);
+  margin: 0 0 24px;
+}
+
+.dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #2DBE6C;
+  animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+  0% {
+    box-shadow: 0 0 0 0 rgba(45, 190, 108, 0.55);
+  }
+  100% {
+    box-shadow: 0 0 0 10px rgba(45, 190, 108, 0);
+  }
+}
+
+.hero h1 {
+  font-size: clamp(2.8rem, 8vw, 5.2rem);
+  line-height: 1;
+  letter-spacing: -0.03em;
+  margin: 0 0 16px;
+  font-weight: 700;
+}
+
+.hero .role {
+  font-size: 1.3rem;
+  font-weight: 500;
+  margin: 0 0 14px;
+}
+
+.hero .lead {
+  color: var(--muted);
+  max-width: 46ch;
+  margin: 0 0 30px;
+}
+
+.btns {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.btn {
+  display: inline-block;
+  padding: 12px 22px;
+  border-radius: 10px;
+  font-weight: 700;
+  text-decoration: none;
+  border: 1.5px solid var(--ink);
+  color: var(--ink);
+  background: transparent;
+  transition: transform 0.2s, background 0.2s;
+  cursor: pointer;
+  font-family: inherit;
+  font-size: 1rem;
+}
+
+.btn:hover {
+  transform: translateY(-2px);
+}
+
+.btn.primary {
+  background: var(--ink);
+  color: var(--bg);
+}
+
+/* Scroll reveal */
+.rv {
+  transition: opacity 0.8s cubic-bezier(0.2, 0.7, 0.2, 1),
+              transform 0.8s cubic-bezier(0.2, 0.7, 0.2, 1);
+  transition-delay: var(--d, 0s);
+}
+
+.js .rv {
+  opacity: 0;
+  transform: translateY(26px);
+}
+
+.js .rv.in {
+  opacity: 1;
+  transform: none;
+}
+
+/* Surfaces and interactive spotlight */
+.card,
+.group,
+.tile,
+.ch,
+.row {
+  position: relative;
+  background: var(--surf);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 22px;
+  overflow: hidden;
+}
+
+.card::before,
+.group::before,
+.tile::before,
+.ch::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.25s;
+  background: radial-gradient(
+    260px circle at var(--mx, 50%) var(--my, 50%),
+    color-mix(in srgb, var(--accent) 16%, transparent),
+    transparent 70%
+  );
+}
+
+.card:hover::before,
+.group:hover::before,
+.tile:hover::before,
+.ch:hover::before {
+  opacity: 1;
+}
+
+.card h3,
+.group h3,
+.tile h3 {
+  margin: 0 0 8px;
+  font-size: 1.12rem;
+}
+
+.card p,
+.tile p {
+  margin: 0 0 12px;
+  color: var(--muted);
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+}
+
+.card .links {
+  margin-top: auto;
+  display: flex;
+  gap: 18px;
+  font-weight: 500;
+}
+
+.empty {
+  background: transparent;
+  border: 2px dashed var(--line);
+}
+
+/* About & code snippet */
+.about p {
+  margin: 0 0 16px;
+  max-width: 62ch;
+}
+
+pre.code {
+  margin: 0;
+  background: var(--code);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 0;
+  overflow: hidden;
+  color: #E3E9F5;
+  font: 400 0.9rem/1.75 "JetBrains Mono", ui-monospace, Menlo, Consolas, monospace;
+}
+
+pre.code .bar1 {
+  display: block;
+  padding: 10px 18px;
+  border-bottom: 1px solid rgba(160, 185, 230, 0.18);
+  color: #9AA9C4;
+  font-size: 0.8rem;
+}
+
+pre.code code {
+  display: block;
+  padding: 18px 20px;
+  overflow-x: auto;
+}
+
+.k {
+  color: #FFD43B;
+}
+
+.s {
+  color: #8FD6A9;
+}
+
+.f {
+  color: #7DB3E8;
+}
+
+/* Skill chips */
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.chips li {
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  padding: 4px 11px;
+  font: 500 0.85rem "JetBrains Mono", monospace;
+  background: var(--bg);
+}
+
+.chips li.learning {
+  border-style: dashed;
+  color: var(--muted);
+}
+
+/* Academic rows & SGPA bars */
+.row strong {
+  display: block;
+  font-size: 1.08rem;
+}
+
+.row span {
+  display: block;
+  color: var(--muted);
+}
+
+.bars {
+  display: grid;
+  gap: 12px;
+  margin-top: 14px;
+}
+
+.bar {
+  display: grid;
+  grid-template-columns: 92px 1fr 34px;
+  gap: 12px;
+  align-items: center;
+  font: 500 0.85rem "JetBrains Mono", monospace;
+  color: var(--muted);
+}
+
+.trk {
+  height: 10px;
+  border-radius: 6px;
+  background: var(--line);
+  overflow: hidden;
+}
+
+.trk i {
+  display: block;
+  height: 100%;
+  width: 0;
+  background: var(--accent);
+  border-radius: 6px;
+  transition: width 1.4s cubic-bezier(0.2, 0.7, 0.2, 1) 0.2s;
+}
+
+.in .trk i {
+  width: var(--w);
+}
+
+.bar b {
+  color: var(--ink);
+}
+
+/* Contact channels & message composer */
+.ch {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 14px;
+  padding: 16px 18px;
+}
+
+.ch small {
+  flex-basis: 100%;
+  font: 500 0.78rem "JetBrains Mono", monospace;
+  color: var(--muted);
+}
+
+.ch a {
+  font: 500 0.98rem "JetBrains Mono", monospace;
+  word-break: break-all;
+  flex: 1;
+}
+
+.ch button {
+  font: 500 0.8rem "JetBrains Mono", monospace;
+  border: 1px solid var(--line);
+  background: transparent;
+  color: var(--ink);
+  border-radius: 8px;
+  padding: 6px 12px;
+  cursor: pointer;
+}
+
+.compose label {
+  display: block;
+  font: 500 0.8rem "JetBrains Mono", monospace;
+  color: var(--muted);
+  margin: 0 0 14px;
+}
+
+.compose input,
+.compose textarea {
+  display: block;
+  width: 100%;
+  margin-top: 6px;
+  padding: 10px 12px;
+  background: var(--bg);
+  color: var(--ink);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  font: 400 1rem "Bricolage Grotesque", sans-serif;
+}
+
+.compose textarea {
+  min-height: 110px;
+  resize: vertical;
+}
+
+#st {
+  min-height: 1.4em;
+  color: var(--muted);
+  font: 500 0.85rem "JetBrains Mono", monospace;
+  margin: 12px 0 0;
+}
+
+.ftname {
+  font-size: clamp(2.4rem, 11vw, 7.5rem);
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: -0.03em;
+  color: transparent;
+  -webkit-text-stroke: 1px var(--muted);
+  opacity: 0.45;
+  margin: 0 0 24px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+
+  .js .rv {
+    opacity: 1;
+    transform: none;
+  }
+
+  .trk i {
+    width: var(--w);
+  }
+}
